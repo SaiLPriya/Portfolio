@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Projects | Sai Lakshmi Priya</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+      <link rel="icon" type="image/png" href="favicon.png" />
+
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <header>
+      <div class="container nav">
+        <div class="logo">Sai Lakshmi Priya</div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Projects -->
+    <section class="fade-in">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-subtitle">
+          A selection of projects that show how I think, build, and ship.
+        </p>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3 class="project-title">
+              Corn Leaf Disease Detection (InceptionV3)
+            </h3>
+            <p class="project-tagline">
+              Deep learning project for classifying corn leaf diseases.
+            </p>
+            <p class="project-desc">
+              Built a model using InceptionV3 to classify corn leaves into
+              blight, common rust, gray leaf spot, and healthy. Integrated with
+              a simple UI where users can upload images and get predictions.
+            </p>
+            <p class="project-meta">
+              <strong>Tech:</strong> Python, TensorFlow/Keras, InceptionV3,
+              basic web interface
+            </p>
+          </article>
+
+          <article class="project-card">
+            <h3 class="project-title">Ramachandra Brothers Website</h3>
+            <p class="project-tagline">Business website for a local brand.</p>
+            <p class="project-desc">
+              Designed and developed a responsive website using HTML, CSS, and
+              PHP. Focused on clean layout, product display, and easy
+              navigation.
+            </p>
+            <p class="project-meta">
+              <strong>Tech:</strong> HTML, TailwindCSS, PHP
+            </p>
+          </article>
+
+          <article class="project-card">
+            <h3 class="project-title">AI-Powered Customer Support Chatbot</h3>
+            <p class="project-tagline">Smart chat assistant to automate and streamline customer queries.</p>
+            <p class="project-desc">
+               Built a FastAPI-powered AI chatbot using OpenAI API that automated 80% of customer queries, optimized responses to under 400ms, and deployed the solution in a Docker container on AWS.
+            </p>
+            <p class="project-meta">
+              <strong>Tech:</strong> Python, FASTAPI, OpenAI API, Docker, PostgreSQL
+            </p>
+          </article>
+
+          <article class="project-card">
+            <h3 class="project-title">Real-Time Data Analytics Dashboard</h3>
+            <p class="project-tagline">
+              Interactive dashboard for live data tracking and business insights.
+            </p>
+            <p class="project-desc">
+              Developed a full-stack real-time analytics dashboard by building React.js visualizations, creating secure FastAPI endpoints to stream PostgreSQL data, and implementing advanced filtering and reporting features for actionable business insights.
+            </p>
+            <p class="project-meta">
+              <strong>Tech:</strong> React.js, FASTAPI, PostgreSQL, AWS
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container footer-inner">
+        <div>© <span id="year"></span> Sai Lakshmi Priya. All rights reserved.</div>
+        <div class="footer-links">
+          <a href="https://github.com/SaiLPriya" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/sai-lakshmi-priya-marturu/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+
+    <script src="app.js"></script>
+  </body>
+</html>
+
